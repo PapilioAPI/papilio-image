@@ -4,26 +4,41 @@
     <img src="assets/banner-light.svg" width="540" alt="Papilio Image">
   </picture>
   <h1>Papilio Image</h1>
-  <p>Image conversion, quality controls, metadata and optical character recognition.</p>
-
-[فارسی](README.fa.md) · [Verification plan](tests/README.md) · [MIT](LICENSE)
-
 </div>
 
-## Development status
+[فارسی](README.fa.md) · [Guides](docs/README.md) · [Architecture](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT](LICENSE)
 
-This private scaffold provides an importable package for Python 3.11+.
-The feature API is still in design.
+Read image metadata, validate dimensions, edit frames, resize and encode images with format-specific quality options.
 
-[Existing implementation](https://github.com/PapilioAPI/papilio-files/tree/main/src/papilio_files/image)
+Pick output quality per image format. Install OCR or libvips support only for operations using those backends.
 
-## Local installation
+## Install from source
 
-Run these commands from the repository root in a virtual environment.
+Development build • Python >=3.11. Run in a virtual environment from the repository root.
 
 ```sh
-python -m pip install .
-python -c "import papilio_image"
+python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" .
 ```
 
-A successful import exits silently.
+Git installs the related packages from their main branches. Pin each reference to a commit for reproducible builds.
+
+## Example
+
+```python
+from papilio_image import WebP
+
+settings = WebP(quality=80)
+assert settings.quality == 80
+```
+
+## Optional features
+
+`vips`, `ocr`, `all`
+
+Example installation
+
+```sh
+python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" ".[vips]"
+```
+
+[Usage and configuration](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-image/issues)
