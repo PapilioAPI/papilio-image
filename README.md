@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="540" alt="Papilio Image">
+    <img src="assets/banner-light.svg" width="1120" alt="Papilio Image">
   </picture>
   <h1>Papilio Image</h1>
 </div>
@@ -12,9 +12,9 @@ Read image metadata, validate dimensions, edit frames, resize and encode images 
 
 Pick output quality per image format. Install OCR or libvips support only for operations using those backends.
 
-## Install from source
+## Install from a checkout
 
-Development build • Python >=3.11. Run in a virtual environment from the repository root.
+Python >=3.11 · Run from the repository root in a virtual environment.
 
 ```sh
 python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" .
@@ -40,5 +40,9 @@ Example installation
 ```sh
 python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" ".[vips]"
 ```
+
+## Related packages
+
+[`papilio-files`](https://github.com/PapilioAPI/papilio-files) · [`papilio-av`](https://github.com/PapilioAPI/papilio-av) · [`papilio-pdf`](https://github.com/PapilioAPI/papilio-pdf) · [All Papilio packages](https://github.com/PapilioAPI/papilio#explore-the-ecosystem)
 
 [Usage and configuration](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-image/issues)

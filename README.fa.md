@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="540" alt="Papilio Image">
+    <img src="assets/banner-light.svg" width="1120" alt="Papilio Image">
   </picture>
   <h1>Papilio Image</h1>
 </div>
@@ -12,9 +12,9 @@
 
 کیفیت را برای فرمت خروجی تنظیم کنید. OCR و libvips فقط برای عملیات مربوط به همان بخش لازم‌اند.
 
-## نصب از سورس
+## نصب از کد محلی
 
-نسخهٔ توسعه • پایتون >=3.11. در محیط مجازی و از ریشهٔ مخزن اجرا کنید.
+پایتون >=3.11 · دستور را از ریشهٔ مخزن در یک محیط مجازی اجرا کنید.
 
 ```sh
 python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" .
@@ -40,5 +40,9 @@ assert settings.quality == 80
 ```sh
 python -m pip install "papilio-files @ git+https://github.com/PapilioAPI/papilio-files.git@main" ".[vips]"
 ```
+
+## بسته‌های مرتبط
+
+[`papilio-files`](https://github.com/PapilioAPI/papilio-files) · [`papilio-av`](https://github.com/PapilioAPI/papilio-av) · [`papilio-pdf`](https://github.com/PapilioAPI/papilio-pdf) · [همهٔ بسته‌های Papilio](https://github.com/PapilioAPI/papilio/blob/main/README.fa.md#ابزارهای-اکوسیستم)
 
 [راهنمای استفاده و تنظیمات](docs/README.md) · [GitHub Issues](https://github.com/PapilioAPI/papilio-image/issues)
